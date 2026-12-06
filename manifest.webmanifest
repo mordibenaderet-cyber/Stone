@@ -1,16 +1,13 @@
 {
-  "name":"StoneCount – ניהול כמויות אבן",
-  "short_name":"StoneCount",
-  "description":"חישוב כמויות אבן חיפוי טובזה וקופינג לפי אזור",
-  "start_url":"./index.html",
-  "scope":"./",
-  "display":"standalone",
-  "background_color":"#0c1521",
-  "theme_color":"#101d2d",
-  "lang":"he",
-  "dir":"rtl",
-  "icons":[
-    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"},
-    {"src":"./apple-touch-icon.png","sizes":"180x180","type":"image/png","purpose":"any maskable"}
-  ]
+ "name":"עבודות אבן – מעקב השלמות",
+ "short_name":"עבודות אבן",
+ "description":"תיעוד וניהול עבודות אבן פתוחות לפי בניינים, דירות ואזורי פיתוח",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "background_color":"#f5f7f6",
+ "theme_color":"#123b38",
+ "dir":"rtl",
+ "lang":"he",
+ "icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"},{"src":"./apple-touch-icon.png","sizes":"180x180","type":"image/png"}]
 }
